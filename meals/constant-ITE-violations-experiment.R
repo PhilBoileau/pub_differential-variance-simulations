@@ -41,7 +41,7 @@ estimators_config <- read_json(
 estimator_colors <- readRDS("configs/estimator_colors.rds")
 
 # Source required scripts
-source("helpers/SL-wrappers.R")
+source("R/helpers/SL-wrappers.R")
 source("R/dgp-functions/constant-ITE-violations-dgp.R")
 source("R/method-functions/make-cmldiffvar-method.R")
 source("R/method-functions/causal-random-forest-with-error.R")

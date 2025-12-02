@@ -44,7 +44,7 @@ true_value <- readRDS("configs/mult_robst_true_value.rds")
 estimator_colors <- readRDS("configs/estimator_colors.rds")
 
 # Source required scripts
-source("helpers/SL-wrappers.R")
+source("R/helpers/SL-wrappers.R")
 source("R/dgp-functions/multiple-robustness-dgp.R")
 source("R/method-functions/make-cmldiffvar-method.R")
 source("R/eval-functions/evaluate-absolute-bias.R")
