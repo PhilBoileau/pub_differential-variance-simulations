@@ -5,7 +5,7 @@ Niklas Nielsen, Patrick Lawler, and Mireille Schnitzer
 
  
 This repository contains the code required to reproduce, and even extend, the
-numerical experiments presented in the *Assumption-Lean Differential Variance
+numerical experiments presented in *Assumption-Lean Differential Variance
 Inference for Heterogeneous Treatment Effect Detection*. These simulations rely
 on the [`simChef`](https://github.com/Yu-Group/simChef) `R` package's flexible
 framework.
